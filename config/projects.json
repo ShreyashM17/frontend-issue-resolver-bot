@@ -1,0 +1,19 @@
+{
+  "projects": [
+    {
+      "alias": "sample-frontend",
+      "localPath": "C:\\Users\\Shreyash\\Desktop\\sample-frontend",
+      "defaultBranch": "main",
+      "commands": {
+        "install": ["npm", "ci"],
+        "start": ["npm", "run", "dev"],
+        "healthCheck": ["npm", "run", "healthcheck"],
+        "test": ["npm", "test", "--", "--runInBand"]
+      },
+      "baseUrl": "http://127.0.0.1:3000",
+      "allowedRoutes": ["/", "/settings"],
+      "browserProfilePath": "C:\\Users\\Shreyash\\AppData\\Local\\SlackToUiFix\\profiles\\sample-frontend",
+      "optionalEnvironmentVariables": ["SAMPLE_API_URL"]
+    }
+  ]
+}
